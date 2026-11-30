@@ -1,0 +1,17 @@
+{
+  "name": "hotel-booking",
+  "version": "1.0.0",
+  "description": "Modern Hotel Booking Application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.5.0",
+    "mysql2": "^3.12.0"
+  }
+}
